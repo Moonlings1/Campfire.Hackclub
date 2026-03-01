@@ -1,4 +1,4 @@
-Defunct Miner!
+# Defunct Miner!
 
 The protagonist of this cute platformer is a retired miner-turned-explorer trying to make ends meet.
 
