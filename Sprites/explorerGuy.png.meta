@@ -1,0 +1,525 @@
+fileFormatVersion: 2
+guid: 60d309dc7c934c74d896da88ca81989c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5094212553027666702
+    second: explorerGuy_0
+  - first:
+      213: -2955346338967379237
+    second: explorerGuy_1
+  - first:
+      213: -3314446267745943950
+    second: explorerGuy_2
+  - first:
+      213: -7153517298887242688
+    second: explorerGuy_3
+  - first:
+      213: 5535785702892466987
+    second: explorerGuy_4
+  - first:
+      213: -2742872378443640917
+    second: explorerGuy_5
+  - first:
+      213: 3509034311984538468
+    second: explorerGuy_6
+  - first:
+      213: -8242673138554438248
+    second: explorerGuy_7
+  - first:
+      213: 4162753179191650735
+    second: explorerGuy_8
+  - first:
+      213: -5822444701352311529
+    second: explorerGuy_9
+  - first:
+      213: 7463555104653122756
+    second: explorerGuy_10
+  - first:
+      213: -6079948565174863480
+    second: explorerGuy_11
+  - first:
+      213: -1980633230843906002
+    second: explorerGuy_12
+  - first:
+      213: 5526378479536905387
+    second: explorerGuy_13
+  - first:
+      213: -739005287934670097
+    second: explorerGuy_14
+  - first:
+      213: 8343484871930079504
+    second: explorerGuy_15
+  - first:
+      213: 2650423802036131291
+    second: explorerGuy_16
+  - first:
+      213: -546206528409470626
+    second: explorerGuy_17
+  - first:
+      213: -3989215788973360142
+    second: explorerGuy_18
+  - first:
+      213: 4981713424026204402
+    second: explorerGuy_19
+  - first:
+      213: 6075925490527583281
+    second: explorerGuy_20
+  - first:
+      213: 3311164384119906588
+    second: explorerGuy_21
+  - first:
+      213: 3431605880857200214
+    second: explorerGuy_22
+  - first:
+      213: 2652249833601974372
+    second: explorerGuy_23
+  - first:
+      213: -1852646251169822659
+    second: explorerGuy_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: explorerGuy_Walk1
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 609
+        width: 262
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc337e5ca8bd49b0800000000000000
+      internalID: -5094212553027666702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Walk2
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 609
+        width: 262
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2299da9208cf6d0800000000000000
+      internalID: -2955346338967379237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Walk3
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 609
+        width: 262
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e32ef1ea8b002d0800000000000000
+      internalID: -3314446267745943950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Walk4
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 609
+        width: 262
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cc639eae999bc90800000000000000
+      internalID: -7153517298887242688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Walk5
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 609
+        width: 262
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23779554cf03dc40800000000000000
+      internalID: 5535785702892466987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Walk6
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 609
+        width: 262
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafc2aaaa1c5fe9d0800000000000000
+      internalID: -2742872378443640917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Dash1
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 400
+        width: 262
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dfec8b3742c9d80800000000000000
+      internalID: -8242673138554438248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Dash2
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 400
+        width: 262
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7154a8b8465823fa0800000000000000
+      internalID: -5822444701352311529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Dash3
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 400
+        width: 262
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8893b103efeaf9ba0800000000000000
+      internalID: -6079948565174863480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Dash4
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 400
+        width: 262
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac192772f3a1bc40800000000000000
+      internalID: 5526378479536905387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Jump1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 39
+        width: 272
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11646cc67e93fd20800000000000000
+      internalID: 3311164384119906588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Jump2
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 39
+        width: 272
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65682a10e538f9f20800000000000000
+      internalID: 3431605880857200214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Jump3
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 39
+        width: 272
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4604f63eb2faec420800000000000000
+      internalID: 2652249833601974372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explorerGuy_Jump4
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 39
+        width: 272
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d384090ec041a46e0800000000000000
+      internalID: -1852646251169822659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c5a3d4951282b8945adbc2072c670a40
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      explorerGuy_10: 7463555104653122756
+      explorerGuy_12: -1980633230843906002
+      explorerGuy_14: -739005287934670097
+      explorerGuy_15: 8343484871930079504
+      explorerGuy_16: 2650423802036131291
+      explorerGuy_17: -546206528409470626
+      explorerGuy_18: -3989215788973360142
+      explorerGuy_19: 4981713424026204402
+      explorerGuy_20: 6075925490527583281
+      explorerGuy_6: 3509034311984538468
+      explorerGuy_8: 4162753179191650735
+      explorerGuy_Dash1: -8242673138554438248
+      explorerGuy_Dash2: -5822444701352311529
+      explorerGuy_Dash3: -6079948565174863480
+      explorerGuy_Dash4: 5526378479536905387
+      explorerGuy_Jump1: 3311164384119906588
+      explorerGuy_Jump2: 3431605880857200214
+      explorerGuy_Jump3: 2652249833601974372
+      explorerGuy_Jump4: -1852646251169822659
+      explorerGuy_Walk1: -5094212553027666702
+      explorerGuy_Walk2: -2955346338967379237
+      explorerGuy_Walk3: -3314446267745943950
+      explorerGuy_Walk4: -7153517298887242688
+      explorerGuy_Walk5: 5535785702892466987
+      explorerGuy_Walk6: -2742872378443640917
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
